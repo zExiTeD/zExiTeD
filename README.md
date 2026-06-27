@@ -13,3 +13,7 @@ How do i learn these concepts,
   + [ The Book of Shaders ](https://thebookofshaders.com/)
   + [ Writing an Interpreter in go](https://interpreterbook.com/)
   + [ Computer Systems - A programmers Prespective](https://www.goodreads.com/en/book/show/829182.Computer_Systems)
+
+
+“Science is what we understand well enough to explain to a computer; art is everything else.”  
+  -Donald E. Knuth
